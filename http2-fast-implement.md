@@ -80,7 +80,7 @@ HTTP2 は現在以下のハンドシェイク方法があります。
 - SETTINGS を最初に送り、受け取ります。(StreamId=0)
 - HEADERS を使って GET を送ります。(StreamId=1)
 - HEADERS と DATA を使ってレスポンスを受け取ります。(StreamId=1)
-- GOAWAY を最後に送って終わり。(StreamId=0)
+- 受信する HEADERS または DATA の END_STREAM フラグを見た後, GOAWAY を最後に送って終わり。(StreamId=0)
 
 
 ということで、他のフレームは無視して、最小の GET を成功させましょう。
@@ -101,7 +101,7 @@ HTTP2 は現在以下のハンドシェイク方法があります。
 - SETTINGS を最初受け取り、返します。(StreamId=0)
 - HEADERS を受け取ります。(StreamId=1)
 - HEADERS と DATA を使ってレスポンスを送ります。(StreamId=1)
-- GOAWAY を最後に受け取って終わり。(StreamId=0)
+- 受信する HEADERS または DATA の END_STREAM フラグを見た後, GOAWAY を最後に受け取って終わり。(StreamId=0)
 
 SETTINGS は受け取ったら無視して構いません。
 
