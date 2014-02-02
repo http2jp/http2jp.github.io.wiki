@@ -17,7 +17,7 @@ http2 を実装するということは。
 (このドキュメントは、 https://gist.github.com/tatsuhiro-t/7397929 を元にする)
 HPACK は以下の要素を使って、ヘッダをなるべく小さく圧縮します。
 
-- Huffman Code
+- Huffman Coding
 - Reference Set
 - Header Field Representation
 
@@ -25,10 +25,9 @@ HPACK は以下の要素を使って、ヘッダをなるべく小さく圧縮�
 それぞれで一番楽をし、それを naive と言いいます。(http://mew.org/~kazu/material/2014-hpack.pdf P11)
 
 
-### Huffman Code
+### Huffman Coding
 
-Huffman Code は、予め算出された Huffman Table を用いて、バイト列を小さく変換します。
-しかし、これはオプションで簡略化できるので、使いません。
+Huffman Coding は、HTTP2 仕様に定義される静的な Huffman Table を用いてヘッダーフィールドの文字列をハフマン符号化します。送信側がハフマン符号化をするかしないかを決めることができるので、実装する必要はありません。
 
 
 ### Reference Set
