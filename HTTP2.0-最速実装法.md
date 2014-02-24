@@ -79,7 +79,8 @@ Magic Octet とは, 24 バイトのバイナリデータで 16 進表記では�
 
 ### フレーム
 
-- SETTINGS を最初に送り、受け取ります。(StreamId=0)
+- SETTINGS を最初に送り、 ACK を受け取ります。(StreamId=0)
+- SETTINGS を受け取り、同じく ACK を返します。(StreamID=0)
 - HEADERS を使って GET を送ります。(StreamId=1)
 - HEADERS と DATA を使ってレスポンスを受け取ります。(StreamId=1)
 - 受信する HEADERS または DATA の END_STREAM フラグを見た後, GOAWAY を最後に送って終わり。(StreamId=0)
