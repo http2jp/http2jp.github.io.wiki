@@ -1,0 +1,14 @@
+- WG Last Call (4月中)
+
+- IIJ 引っ越し(mid 6)
+- Interim in NY (6/5-6)
+- IETF Toront (7/20-25)
+- http2study Toront 報告会 @21cafe (end 7)
+-- 報告
+-- yuki の何か
+- IIJ 引っ越し終わり(mid 7)
+- IETF Last Call (8)
+- http2study WGLC review @IIJ(mid 8)
+-- 章ごとに担当決めて読む
+- 9, 10, 11
+-- あの人が来日するかも？
