@@ -1,9 +1,10 @@
-- WG Last Call (4月中)
+# road map
 
-- IIJ 引っ越し(mid 6)
-- Interim in NY (6/5-6)
-- IETF Toront (7/20-25)
-- http2study Toront 報告会 @21cafe (end 7)
+- <del>4月中: WG Last Call</del>
+- mid 6: IIJ 引っ越し
+- <del>6/5-6: Interim in NY</del>
+- <del>7/20-25: IETF Toront</del>
+- 7/30: http2study#5 Toront 報告会 @21cafe
 -- 報告
 -- yuki の何か
 - IIJ 引っ越し終わり(mid 7)
