@@ -1,14 +1,37 @@
 # road map
 
 - <del>4月中: WG Last Call</del>
-- mid 6: IIJ 引っ越し開始
+- <del>mid 6: IIJ 引っ越し開始</del>
 - <del>6/5-6: Interim in NY</del>
 - <del>7/20-25: IETF Toront</del>
-- 7/30: http2study#5 Toront 報告会 @21cafe
--- 報告
--- yuki の何か
-- mid 7: IIJ 引っ越し完了
-- 8: IETF Last Call
-- mid 8: http2study WGLC review @IIJ
--- 章ごとに担当決めて読む
-- 9, 10, 11: あの人が来日するかも？
+- <del>7/30: http2study#5 Toronto 報告会 @21cafe</del>
+- <del>mid 7: IIJ 引っ越し完了</del>
+- 8月中: WGLC Last Call with draft-14 / hpack-09
+- 8月中旬: online(今日の話の続き)
+- 9/6: #http2study hack-a-thon @IIJ
+-- 最速実装 by @syucream
+-- hpack-test-case-09 complete
+-- HTTP3 に向けた問題点の整理 by @flano-yuki 
+-- interop by @nunnun, @summerwind (ヒロと夏風さんに音頭をとってもらう)
+-- http2-test-framework by @kazu-yamamoto 
+- 10, 11:
+-- 何かあるかも (ここまでに準備をしておきたい)
+-- Ilya が来日するかも？
+- 11/14: IETF ホノルル
+- 11下旬: 報告会
+- 12下旬: HTTP2 アドベントカレンダー
+
+# WG
+
+## interop
+
+@kazu-yamamoto , @summerwind さんあたりが色々作って欲しい 
+@nunnun がんがれ、超がんがれ
+
+## hpack-test-case
+
+このまま完成させればいい
+
+## 最速実装
+
+@syucream が更新
