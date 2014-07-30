@@ -9,14 +9,14 @@
 - 8月中: WGLC Last Call with draft-14 / hpack-09
 - 8月中旬: online(今日の話の続き)
 - 9/6: #http2study hack-a-thon @IIJ
--- 最速実装 by @syucream
--- hpack-test-case-09 complete
--- HTTP3 に向けた問題点の整理 by @flano-yuki 
--- interop by @nunnun, @summerwind (ヒロと夏風さんに音頭をとってもらう)
--- http2-test-framework by @kazu-yamamoto 
+ - 最速実装 by @syucream
+ - hpack-test-case-09 complete
+ - HTTP3 に向けた問題点の整理 by @flano-yuki 
+ - interop by @nunnun, @summerwind (ヒロと夏風さんに音頭をとってもらう)
+ - http2-test-framework by @kazu-yamamoto 
 - 10, 11:
--- 何かあるかも (ここまでに準備をしておきたい)
--- Ilya が来日するかも？
+ - 何かあるかも (ここまでに準備をしておきたい)
+ - Ilya が来日するかも？
 - 11/14: IETF ホノルル
 - 11下旬: 報告会
 - 12下旬: HTTP2 アドベントカレンダー
