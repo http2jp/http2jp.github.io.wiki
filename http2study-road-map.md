@@ -6,7 +6,7 @@
 - <del>7/20-25: IETF Toront</del>
 - <del>7/30: http2study#5 Toronto 報告会 @21cafe</del>
 - <del>mid 7: IIJ 引っ越し完了</del>
-- 8月中: WGLC Last Call with draft-14 / hpack-09
+- <del>8/1: WGLC Last Call with draft-14 / hpack-09</del>
 - 8月中旬: online(今日の話の続き)
 - 9/6: #http2study hack-a-thon @IIJ
  - 最速実装 by @syucream
