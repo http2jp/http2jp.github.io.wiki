@@ -57,6 +57,7 @@ HTTP2 は現在以下のハンドシェイク方法があります。
 - https で NPN を用いる
 - https で ALPN を用いる
 - http で Upgrade を用いる
+- http で Atl-Svc を用いる
 - http で事前知識を用いる
 
 HTTP2 においては、本来 NPN は非公式であり ALPN が正式採用になる予定ですが、この原稿執筆時点では ALPN の普及が進んでいないため、多くの HTTP2 実装では SPDY の流れを受けて引き続き NPN を利用および提供しています。
