@@ -14,14 +14,16 @@
  - HTTP3 に向けた問題点の整理 by @flano-yuki 
  - interop by @nunnun, @summerwind (ヒロと夏風さんに音頭をとってもらう)
  - http2-test-framework by @kazu-yamamoto
+- 9/15-18: O'Reilly Velocity
 - 10: 仕込み期間
+- 10/28: draft-15?
 - 11/3: HTTP2 conference
  - Keynote: xxxx 
  - Session: 30min
  - LT: 5min * 5
 - 11/5: 出版記念イベント
 - 11/14: IETF ホノルル
-- 12上旬: 報告会
+- 11/27: 報告会@21cafe
 - 12下旬: HTTP2 アドベントカレンダー
 
 # WG
