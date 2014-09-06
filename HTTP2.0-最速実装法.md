@@ -123,3 +123,9 @@ SETTINGS は受け取ったら無視して構いません。
 - PING
 - PUSH PROMISE
 - etc, etc, etc
+
+## 参考資料
+
+- [HTTP2 最速実装 〜入門編〜](http://www.slideshare.net/KaoruMaeda/http2simple)
+- [http2 最速実装 v2](http://www.slideshare.net/YoshihiroIwanaga/http2-35067536)
+- [HTTP/2 最速実装 v3](https://speakerdeck.com/syucream/2-zui-su-shi-zhuang-v3)
