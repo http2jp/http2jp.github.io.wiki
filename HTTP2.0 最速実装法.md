@@ -117,6 +117,7 @@ SETTINGS は受け取ったら無視して構いません。
 - HPACK で HeaderTable, StaticTable 対応
 - ALPN 対応
 - Uprade 対応
+- Alt-Svc 対応
 - Stream 実装
 - Flow Control 実装
 - PING
