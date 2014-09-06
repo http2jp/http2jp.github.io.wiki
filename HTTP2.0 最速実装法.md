@@ -76,7 +76,10 @@ Magic Octet とは, 24 バイトのバイナリデータで 16 進表記では�
 - SETTINGS を最初に送り、 ACK を受け取ります。(StreamId=0)
 - SETTINGS を受け取り、同じく ACK を返します。(StreamID=0)
 - HEADERS を使って GET を送ります。(StreamId=1)
+  * flags は 0x5(END_STREAM | END_HEADERS)を立てます。
+  * ペイロードは `Header Block Fragment` のみ。中身はHPACK(naive)に合わせます。
 - HEADERS と DATA を使ってレスポンスを受け取ります。(StreamId=1)
+  * HEADERS は HPACK でフル圧縮してくる可能性があります。最悪読み飛ばしましょう。
 - 受信する HEADERS または DATA の END_STREAM フラグを見た後, GOAWAY を最後に送って終わり。(StreamId=0)
 
 
@@ -97,8 +100,12 @@ Magic Octet とは, 24 バイトのバイナリデータで 16 進表記では�
 
 - SETTINGS を最初受け取り、返します。(StreamId=0)
 - HEADERS を受け取ります。(StreamId=1)
+  * HPACK でフル圧縮してくる可能性があります。最悪読み飛ばしましょう。
 - HEADERS と DATA を使ってレスポンスを送ります。(StreamId=1)
-- 受信する HEADERS または DATA の END_STREAM フラグを見た後, GOAWAY を最後に受け取って終わり。(StreamId=0)
+  * HEADERS の flags は 0x4(END_HEADERS)を立てます。
+  * HEADERS のペイロードは `Header Block Fragment` のみ。中身はHPACK(naive)に合わせます。
+  * DATA の flags は 0x1(END_STREAM) を立てます。
+- 受信する HEADERS の END_STREAM フラグを見た後, GOAWAY を最後に受け取って終わり。(StreamId=0)
 
 SETTINGS は受け取ったら無視して構いません。
 
