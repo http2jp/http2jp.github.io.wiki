@@ -9,19 +9,19 @@
 - <del>8/1: WGLC Last Call with draft-14 / hpack-09</del>
 - <del>8月中旬: online(今日の話の続き)</del>
 - <del>9/6: #http2study hack-a-thon @IIJ</del>
- - 最速実装 by @syucream
- - hpack-test-case-09 complete
- - HTTP3 に向けた問題点の整理 by @flano-yuki 
- - interop by @nunnun, @summerwind (ヒロと夏風さんに音頭をとってもらう)
- - http2-test-framework by @kazu-yamamoto
+ - <del>最速実装 by @syucream
+ - <del>hpack-test-case-09 complete
+ - <del>HTTP3 に向けた問題点の整理 by @flano-yuki 
+ - <del>interop by @nunnun, @summerwind (ヒロと夏風さんに音頭をとってもらう)
+ - <del>http2-test-framework by @kazu-yamamoto
 - 9/15-18: <del>O'Reilly Velocity</del>
 - 10: <del>仕込み期間</del>
 - 10/28: <del>draft-15?</del>
-- 11/3: HTTP2 conference
- - Keynote: xxxx 
- - Session: 30min
- - LT: 5min * 5
-- 11/4: HPBN 出版記念イベント
+- 11/3: <del>HTTP2 conference
+ - <del>Keynote: xxxx 
+ - <del>Session: 30min
+ - <del>LT: 5min * 5
+- <del>11/4: HPBN 出版記念イベント
 - 11/14: IETF ホノルル
 - 11/27: 報告会
 - 12下旬: HTTP2 アドベントカレンダー
