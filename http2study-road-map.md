@@ -24,9 +24,24 @@
 - <del>11/4: HPBN 出版記念イベント
 - <del>11/14: IETF ホノルル
 - <del>11/27: 報告会
-- 12下旬: HTTP2 アドベントカレンダー
-- 年内？: http2-16
-- 1下旬-2上旬: Interop
- - LT
-- 3/22-27: IETF Dallas
-- 4月中旬: 報告会
+- <del>12下旬: HTTP2 アドベントカレンダー</del>
+- <del>年内？: http2-16</del>
+- <del>1/24: Interop</del>
+- <del>3/22-27: IETF Dallas</del>
+- <del>4/14: 祝賀会</del>
+- <del>9/13: ハッカソン</del>
+- <del>10末~11頭: TPAC/IETF</del>
+- <del>http2/quic meetup</del>
+- TPAC/IETF 報告会
+
+
+## 報告会アジェンダ
+
+以下に自分が担当したいところを書いてください。
+早い者勝ちじゃなくそれを元に調整します。
+WG 単位、トピック単位 etc 粒度はおまかせします。
+資料などは 15 分以内で用意してください。
+
+
+- ${名前}: ${内容}
+- jxck: tpac での networking breakout あたり
