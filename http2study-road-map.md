@@ -48,3 +48,4 @@ WG 単位、トピック単位 etc 粒度はおまかせします。
 - maeda: tls 1.3のEncrypted SNI拡張の案
 - iwanaga: homenet xNCP と TTC HTIP
 - syucream: IETF94報告会(Key ヘッダ。他に話す人がいなければ、他の Active Drafts も)
+- masaori: httpbis のどれか
