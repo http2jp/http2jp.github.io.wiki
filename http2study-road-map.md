@@ -47,3 +47,4 @@ WG 単位、トピック単位 etc 粒度はおまかせします。
 - jxck: tpac での networking breakout あたり
 - maeda: tls 1.3のEncrypted SNI拡張の案
 - iwanaga: homenet xNCP と TTC HTIP
+- syucream: IETF94報告会(Key ヘッダ。他に話す人がいなければ、他の Active Drafts も)
