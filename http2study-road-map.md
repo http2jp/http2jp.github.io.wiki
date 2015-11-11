@@ -46,3 +46,4 @@ WG 単位、トピック単位 etc 粒度はおまかせします。
 - ${名前}: ${内容}
 - jxck: tpac での networking breakout あたり
 - maeda: tls 1.3のEncrypted SNI拡張の案
+- iwanaga: homenet xNCP と TTC HTIP
