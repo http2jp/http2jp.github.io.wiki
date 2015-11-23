@@ -42,7 +42,7 @@
 WG 単位、トピック単位 etc 粒度はおまかせします。
 資料などは 15 分以内で用意してください。
 
-時間: 13:00 ~ 18:30 + 🍻
+時間: 13:00 ~ 19:00 + 🍻
 
 
 - ${名前}: ${内容}
@@ -53,3 +53,5 @@ WG 単位、トピック単位 etc 粒度はおまかせします。
 - yuki: httpbis or webpush or iss or hopsrg (優先度順
 - maeda: tls 1.3のEncrypted SNI拡張の案
 - iwanaga: homenet xNCP と TTC HTIP
+
+- その他持ち寄ったネタ
