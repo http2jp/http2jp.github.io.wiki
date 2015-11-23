@@ -44,9 +44,10 @@ WG 単位、トピック単位 etc 粒度はおまかせします。
 
 
 - ${名前}: ${内容}
-- jxck: tpac での networking breakout あたり
-- maeda: tls 1.3のEncrypted SNI拡張の案
-- iwanaga: homenet xNCP と TTC HTIP
+- jxck: TPAC での networking breakout あたり
+- summerwind: TPAC の https everywhere あたり
 - syucream: IETF94報告会(Key ヘッダ。他に話す人がいなければ、他の Active Drafts も)
 - masaori: httpbis のどれか
 - yuki: httpbis or webpush or iss or hopsrg (優先度順
+- maeda: tls 1.3のEncrypted SNI拡張の案
+- iwanaga: homenet xNCP と TTC HTIP
