@@ -43,3 +43,5 @@
 
 - <del>今後の会議</del>
 - <del>アドの会</del>
+
+https://gist.github.com/flano-yuki/7d5ed99df954f3251b9b#gistcomment-1691180
