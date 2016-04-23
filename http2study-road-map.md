@@ -32,26 +32,11 @@
 - <del>9/13: ハッカソン</del>
 - <del>10末~11頭: TPAC/IETF</del>
 - <del>http2/quic meetup</del>
-- TPAC/IETF 報告会
+- <del>TPAC/IETF 報告会(流れた?)</del>
 
+## 2016
 
-## 報告会アジェンダ
-
-以下に自分が担当したいところを書いてください。
-早い者勝ちじゃなくそれを元に調整します。
-WG 単位、トピック単位 etc 粒度はおまかせします。
-資料などは 15~20 分以内で用意してください。
-
-時間: 13:00 ~ 19:00 + 懇親会
-
-
-- ${名前}: ${内容}
-- jxck: TPAC での networking breakout あたり
-- summerwind: TPAC の https everywhere あたり
-- syucream: IETF94報告会(Key ヘッダ。他に話す人がいなければ、他の Active Drafts も)
-- masaori: httpbis のどれか
-- yuki: httpbis or webpush or iss or hopsrg (優先度順
-- maeda: tls 1.3のEncrypted SNI拡張の案
-- iwanaga: homenet xNCP と TTC HTIP
-- その他持ち寄ったネタ
-- 今後の話
+- <del>今後の会議</del>
+- <del>アドの会</del>
+- 認証局
+- TLS1.3
