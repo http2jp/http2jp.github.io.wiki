@@ -43,5 +43,10 @@
 
 - <del>今後の会議</del>
 - <del>アドの会</del>
+- Let's Encrypt, CA
+- CDN (akamai, fastly)
+- http2 workshop 7/25-27
+- 夏 http2conference (8-9月)
+- ops, monitoring, deploy
 
 https://gist.github.com/flano-yuki/7d5ed99df954f3251b9b#gistcomment-1691180
