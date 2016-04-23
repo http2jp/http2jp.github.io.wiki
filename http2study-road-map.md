@@ -44,7 +44,8 @@
 - <del>今後の会議</del>
 - <del>アドの会</del>
 - Let's Encrypt, CA
-- CDN (akamai, fastly)
+- CDN (akamai, cloudflear, fastly)
+- IETF ベルリン 7/16-22
 - http2 workshop 7/25-27
 - 夏 http2conference (8-9月)
 - ops, monitoring, deploy
