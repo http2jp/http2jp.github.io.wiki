@@ -39,5 +39,5 @@
 - <del>今後の会議</del>
 - <del>アドの会</del>
 - Let's Encrypt, 認証局(島岡さん)
-- TLS1.3
+- TLS1.3?
 - HTTP2Conference (夏)
