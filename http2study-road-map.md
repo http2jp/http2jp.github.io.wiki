@@ -1,5 +1,7 @@
 # road map
 
+## 2014
+
 - <del>4月中: WG Last Call</del>
 - <del>mid 6: IIJ 引っ越し開始</del>
 - <del>6/5-6: Interim in NY</del>
@@ -26,6 +28,9 @@
 - <del>11/27: 報告会
 - <del>12下旬: HTTP2 アドベントカレンダー</del>
 - <del>年内？: http2-16</del>
+
+## 2015
+
 - <del>1/24: Interop</del>
 - <del>3/22-27: IETF Dallas</del>
 - <del>4/14: 祝賀会</del>
