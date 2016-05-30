@@ -46,7 +46,7 @@
 - <del>今後の会議</del>
  - 議事録: https://gist.github.com/flano-yuki/7d5ed99df954f3251b9b#gistcomment-1691180
 - <del>アドの話を聞く会</del>
-- Let's Encrypt, CA の話を聞く会
+- <del>Let's Encrypt, CA の話を聞く会</del>
 - CDN (akamai, cloudflear, fastly とか聞けないかな?)
 - IETF ベルリン 7/16-22
 - http2 workshop 7/25-27
