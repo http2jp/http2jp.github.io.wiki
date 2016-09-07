@@ -47,8 +47,15 @@
  - 議事録: https://gist.github.com/flano-yuki/7d5ed99df954f3251b9b#gistcomment-1691180
 - <del>アドの話を聞く会</del>
 - <del>Let's Encrypt, CA の話を聞く会</del>
+- <del>IETF ベルリン 7/16-22</del>
+- <del>http2 workshop 7/25-27</del>
+- <del>夏 http2conference (8-9月)ならず</del>
+- IETF 韓国 11/13-18
+- IETF 報告会 11月末-12月頭 by yuki
+- "HTTP/2, QUIC, TLS1.3 アドベントカレンダー"
 - CDN (akamai, cloudflear, fastly とか聞けないかな?)
-- IETF ベルリン 7/16-22
-- http2 workshop 7/25-27
-- 夏 http2conference (8-9月)
 - ops, monitoring, deploy
+
+## 2017
+
+- ボウズ社/ク社/De社/Y社 知見 1月末
