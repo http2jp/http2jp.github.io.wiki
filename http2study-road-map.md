@@ -58,4 +58,6 @@
 
 ## 2017
 
-- ボウズ社/ク社/De社/Y社 知見 1月末
+- quic meetup 1/25 @ リクルート
+- CDN の話聞きたい 2-3月 by Akamai or Fastly 
+- ボウズ社/ク社/De社/Y社 知見 ?
