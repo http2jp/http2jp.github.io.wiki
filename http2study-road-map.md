@@ -62,5 +62,5 @@
 ## TODO
 
 - ops, monitoring, deploy
-- CDN の話聞きたい by Akamai or Fastly 
+- CDN の話聞きたい by Akamai / Fastly / CloudFlare etc
 - ボウズ社/ク社/De社/Y社 知見 ?
