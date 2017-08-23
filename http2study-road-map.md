@@ -57,7 +57,13 @@
 ## 2017
 
 - <del>quic meetup 1/25 @ リクルート
-- IETF 報告会 8/12 @ リクルート
+- IETF 99 プラハ報告会 8/12 @ リクルート
+- QUIC interim 10月 @ シアトル
+- IETF 100 11月 @ シンガポール
+- アドベントカレンダー
+- QUIC interim 1 月
+
+
 
 ## TODO
 
