@@ -50,14 +50,17 @@
 - <del>IETF ベルリン 7/16-22</del>
 - <del>http2 workshop 7/25-27</del>
 - <del>夏 http2conference (8-9月)ならず</del>
-- IETF 韓国 11/13-18
-- IETF 報告会 11月末-12月頭 by yuki
-- "HTTP/2, QUIC, TLS1.3 アドベントカレンダー"
-- CDN (akamai, cloudflear, fastly とか聞けないかな?)
-- ops, monitoring, deploy
+- <del>IETF 韓国 11/13-18</del>
+- <del>IETF 報告会 11月末-12月頭 by yuki</del>
+- <del>"HTTP/2, QUIC, TLS1.3 アドベントカレンダー"</del>
 
 ## 2017
 
-- quic meetup 1/25 @ リクルート
-- CDN の話聞きたい 2-3月 by Akamai or Fastly 
+- <del>quic meetup 1/25 @ リクルート
+- IETF 報告会 8/12 @ リクルート
+
+## TODO
+
+- ops, monitoring, deploy
+- CDN の話聞きたい by Akamai or Fastly 
 - ボウズ社/ク社/De社/Y社 知見 ?
